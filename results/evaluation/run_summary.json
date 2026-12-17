@@ -93,8 +93,7 @@
    "TT2/ET-CN-195",
    "TT2/ET-CN-294",
    "TT2/ET-EN-286"
-  ],
-  "retry": "failed calls retried once with max_tokens 6000; the rest are repetition loops"
+  ]
  },
  "kg": {
   "model_triples": 69363,

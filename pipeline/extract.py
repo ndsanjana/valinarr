@@ -132,7 +132,7 @@ class Extractor:
         sub = {"type": "object", "properties": {f: self.s2["properties"][f] for f in fields}, "required": list(fields)}
         schema = self._fill_ids(sub, cids, sids)
         r = llm.chat(self.p2_header, user, schema=schema, max_tokens=3000)
-        if r["parsed"] is None:  # one retry with a larger budget; what still fails is a repetition loop
+        if r["parsed"] is None:
             r = llm.chat(self.p2_header, user, schema=schema, max_tokens=6000)
         p, n = r["parsed"], min(len(a["sentences"]), MAX_SENT)
         rec = {"id": a["id"], "question": q["id"], "stage": 2, "finish": r["finish"], "tokens_in": r["tokens_in"],

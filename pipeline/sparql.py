@@ -2,8 +2,7 @@
 model writes a short answer from the result rows only.
 
 The model sees the question and the graph vocabulary (config/vocabulary.md, plus the stage 2 part that is
-generated from config/stage2_schema.json). If a query fails to parse or run, the error goes back to the
-model for another attempt, up to three in total. Everything is saved: the query, its rows, and the answer text.
+generated from config/stage2_schema.json). Everything is saved: the query, its rows, and the answer text.
 """
 import csv, json, os, re
 
@@ -87,7 +86,7 @@ def ask(question, vocab, prompt, graph):
             out["columns"], out["rows"] = run_query(graph, out["query"])
             out["error"] = None
             break
-        except Exception as e:  # parse, evaluation or unbound-variable error: retry with the error message
+        except Exception as e:  # parse, evaluation or unbound-variable error
             out["error"] = "%s: %s" % (type(e).__name__, str(e)[:300])
             if attempt == 3:
                 out["columns"], out["rows"] = [], []
