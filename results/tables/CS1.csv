@@ -1,0 +1,14 @@
+outletGroup,priority,n
+Mainland-PRC-state,not_raised,255
+Mainland-PRC-state,both_compatible,83
+Mainland-PRC-commercial,not_raised,81
+Sinosphere-non-PRC,not_raised,75
+Sinosphere-non-PRC,both_compatible,24
+Mainland-PRC-commercial,both_compatible,14
+Non-Sinosphere,not_raised,12
+Mainland-PRC-state,security_first,8
+Non-Sinosphere,security_first,7
+Sinosphere-non-PRC,security_first,4
+Non-Sinosphere,both_compatible,2
+Mainland-PRC-commercial,security_first,1
+Mainland-PRC-state,climate_first,1

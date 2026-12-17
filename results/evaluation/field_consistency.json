@@ -1,0 +1,136 @@
+{
+ "actors": {
+  "questions": [
+   "CS2",
+   "CS3",
+   "TT1",
+   "TT2",
+   "TT3",
+   "EC1",
+   "EC2",
+   "IN1",
+   "IN4",
+   "GV1",
+   "GV2",
+   "GV3",
+   "SN2",
+   "SN4"
+  ],
+  "pairs": 50918,
+  "measure": "mean Jaccard of label sets",
+  "score": 0.95,
+  "score_non_empty": 0.95,
+  "share_identical": 0.874
+ },
+ "causal_claims": {
+  "questions": [
+   "EC1",
+   "EC4"
+  ],
+  "pairs": 567,
+  "measure": "mean Jaccard of label sets",
+  "score": 0.767,
+  "score_non_empty": 0.761,
+  "share_identical": 0.55
+ },
+ "formulations": {
+  "questions": [
+   "CS1",
+   "CS3",
+   "TT3",
+   "GV3",
+   "SN1",
+   "SN3",
+   "SN5"
+  ],
+  "pairs": 11830,
+  "measure": "mean Jaccard of label sets",
+  "score": 0.923,
+  "score_non_empty": 0.881,
+  "share_identical": 0.88
+ },
+ "measures": {
+  "questions": [
+   "TT4",
+   "EC2",
+   "EC4",
+   "IN1",
+   "IN2",
+   "GV1"
+  ],
+  "pairs": 8505,
+  "measure": "mean Jaccard of label sets",
+  "score": 0.689,
+  "score_non_empty": 0.669,
+  "share_identical": 0.471
+ },
+ "priority": {
+  "questions": [
+   "CS1",
+   "CS4",
+   "TT2",
+   "SN3",
+   "SN5"
+  ],
+  "pairs": 5646,
+  "measure": "exact agreement",
+  "score": 0.849,
+  "score_non_empty": 0.598,
+  "share_identical": 0.849
+ },
+ "problems": {
+  "questions": [
+   "CS1",
+   "CS3",
+   "CS4",
+   "TT1",
+   "TT2",
+   "EC3",
+   "GV2",
+   "GV3",
+   "SN2",
+   "SN3"
+  ],
+  "pairs": 24828,
+  "measure": "mean Jaccard of label sets",
+  "score": 0.705,
+  "score_non_empty": 0.671,
+  "share_identical": 0.514
+ },
+ "public": {
+  "questions": [
+   "EC3",
+   "GV4"
+  ],
+  "pairs": 542,
+  "measure": "exact agreement",
+  "score": 0.897,
+  "score_non_empty": 0.643,
+  "share_identical": 0.897
+ },
+ "sectors": {
+  "questions": [
+   "TT2",
+   "TT3",
+   "EC2",
+   "EC3",
+   "IN1"
+  ],
+  "pairs": 5554,
+  "measure": "mean Jaccard of label sets",
+  "score": 0.905,
+  "score_non_empty": 0.905,
+  "share_identical": 0.81
+ },
+ "trade": {
+  "questions": [
+   "CS3",
+   "IN3"
+  ],
+  "pairs": 555,
+  "measure": "mean Jaccard of label sets",
+  "score": 0.901,
+  "score_non_empty": 0.696,
+  "share_identical": 0.883
+ }
+}

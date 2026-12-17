@@ -1,0 +1,280 @@
+{
+ "threshold": 0.5,
+ "fields": {
+  "actor": {
+   "items": 41857,
+   "mean_confidence": 0.968,
+   "retained": 0.976
+  },
+  "causalClaim": {
+   "items": 2873,
+   "mean_confidence": 0.93,
+   "retained": 0.86
+  },
+  "formulation": {
+   "items": 4071,
+   "mean_confidence": 0.946,
+   "retained": 0.949
+  },
+  "measure": {
+   "items": 10066,
+   "mean_confidence": 0.848,
+   "retained": 0.839
+  },
+  "priority": {
+   "items": 2829,
+   "mean_confidence": 0.879,
+   "retained": 0.909
+  },
+  "problem": {
+   "items": 9855,
+   "mean_confidence": 0.821,
+   "retained": 0.835
+  },
+  "public": {
+   "items": 1084,
+   "mean_confidence": 0.948,
+   "retained": 0.897
+  },
+  "trade": {
+   "items": 525,
+   "mean_confidence": 0.918,
+   "retained": 0.836
+  }
+ },
+ "questions": {
+  "CS1": {
+   "items": 1982,
+   "mean_confidence": 0.906,
+   "retained": 0.941
+  },
+  "CS2": {
+   "items": 3011,
+   "mean_confidence": 0.966,
+   "retained": 0.972
+  },
+  "CS3": {
+   "items": 4736,
+   "mean_confidence": 0.932,
+   "retained": 0.933
+  },
+  "CS4": {
+   "items": 1666,
+   "mean_confidence": 0.815,
+   "retained": 0.822
+  },
+  "TT1": {
+   "items": 4035,
+   "mean_confidence": 0.917,
+   "retained": 0.92
+  },
+  "TT2": {
+   "items": 4557,
+   "mean_confidence": 0.921,
+   "retained": 0.926
+  },
+  "TT3": {
+   "items": 3626,
+   "mean_confidence": 0.964,
+   "retained": 0.974
+  },
+  "TT4": {
+   "items": 1965,
+   "mean_confidence": 0.788,
+   "retained": 0.757
+  },
+  "EC1": {
+   "items": 4479,
+   "mean_confidence": 0.955,
+   "retained": 0.935
+  },
+  "EC2": {
+   "items": 4489,
+   "mean_confidence": 0.942,
+   "retained": 0.948
+  },
+  "EC3": {
+   "items": 1423,
+   "mean_confidence": 0.874,
+   "retained": 0.863
+  },
+  "EC4": {
+   "items": 2987,
+   "mean_confidence": 0.9,
+   "retained": 0.866
+  },
+  "IN1": {
+   "items": 4634,
+   "mean_confidence": 0.933,
+   "retained": 0.941
+  },
+  "IN2": {
+   "items": 1776,
+   "mean_confidence": 0.836,
+   "retained": 0.819
+  },
+  "IN3": {
+   "items": 266,
+   "mean_confidence": 0.934,
+   "retained": 0.868
+  },
+  "IN4": {
+   "items": 3017,
+   "mean_confidence": 0.961,
+   "retained": 0.967
+  },
+  "GV1": {
+   "items": 4626,
+   "mean_confidence": 0.934,
+   "retained": 0.939
+  },
+  "GV2": {
+   "items": 3833,
+   "mean_confidence": 0.94,
+   "retained": 0.949
+  },
+  "GV3": {
+   "items": 4612,
+   "mean_confidence": 0.936,
+   "retained": 0.947
+  },
+  "GV4": {
+   "items": 542,
+   "mean_confidence": 0.948,
+   "retained": 0.897
+  },
+  "SN1": {
+   "items": 597,
+   "mean_confidence": 0.95,
+   "retained": 0.956
+  },
+  "SN2": {
+   "items": 4029,
+   "mean_confidence": 0.925,
+   "retained": 0.932
+  },
+  "SN3": {
+   "items": 2093,
+   "mean_confidence": 0.89,
+   "retained": 0.919
+  },
+  "SN4": {
+   "items": 3016,
+   "mean_confidence": 0.956,
+   "retained": 0.957
+  },
+  "SN5": {
+   "items": 1163,
+   "mean_confidence": 0.918,
+   "retained": 0.947
+  }
+ },
+ "priority_labels": {
+  "CS1": {
+   "all": {
+    "labels": 567,
+    "retained": 549
+   },
+   "both_compatible": {
+    "labels": 123,
+    "retained": 117
+   },
+   "climate_first": {
+    "labels": 1,
+    "retained": 0
+   },
+   "not_raised": {
+    "labels": 423,
+    "retained": 412
+   },
+   "security_first": {
+    "labels": 20,
+    "retained": 20
+   }
+  },
+  "CS4": {
+   "all": {
+    "labels": 566,
+    "retained": 507
+   },
+   "both_compatible": {
+    "labels": 159,
+    "retained": 118
+   },
+   "climate_first": {
+    "labels": 11,
+    "retained": 0
+   },
+   "not_raised": {
+    "labels": 368,
+    "retained": 367
+   },
+   "security_first": {
+    "labels": 28,
+    "retained": 22
+   }
+  },
+  "TT2": {
+   "all": {
+    "labels": 562,
+    "retained": 436
+   },
+   "both_compatible": {
+    "labels": 174,
+    "retained": 120
+   },
+   "climate_first": {
+    "labels": 68,
+    "retained": 0
+   },
+   "not_raised": {
+    "labels": 295,
+    "retained": 295
+   },
+   "security_first": {
+    "labels": 25,
+    "retained": 21
+   }
+  },
+  "SN3": {
+   "all": {
+    "labels": 567,
+    "retained": 541
+   },
+   "both_compatible": {
+    "labels": 105,
+    "retained": 104
+   },
+   "climate_first": {
+    "labels": 1,
+    "retained": 0
+   },
+   "not_raised": {
+    "labels": 434,
+    "retained": 413
+   },
+   "security_first": {
+    "labels": 27,
+    "retained": 24
+   }
+  },
+  "SN5": {
+   "all": {
+    "labels": 567,
+    "retained": 539
+   },
+   "both_compatible": {
+    "labels": 102,
+    "retained": 101
+   },
+   "not_raised": {
+    "labels": 435,
+    "retained": 415
+   },
+   "security_first": {
+    "labels": 30,
+    "retained": 23
+   }
+  }
+ }
+}

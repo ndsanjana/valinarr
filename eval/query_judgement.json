@@ -1,0 +1,105 @@
+{
+ "judge": "an LLM, reading each generated query against the graph vocabulary and the question's graph",
+ "verdicts": {
+  "CS1": {
+   "verdict": "partly",
+   "note": "priority position per outlet group as raw counts; groups differ in size (347 vs 21) and language is not split, which hides the one real difference"
+  },
+  "CS2": {
+   "verdict": "partly",
+   "note": "roles of character actors by type; who gets a voice (quoted speakers) is not tested, and citizen agency is read from the Hero role only"
+  },
+  "CS3": {
+   "verdict": "partly",
+   "note": "only the exact name 'China'; Victim counted only with a trade barrier and Villain only with a coal problem, so other cases drop out"
+  },
+  "CS4": {
+   "verdict": "partly",
+   "note": "restricted to 2021-22, so there is no baseline to show a shift"
+  },
+  "TT1": {
+   "verdict": "partly",
+   "note": "groups by free-text solution and person name, mostly n=1, cut at 50 rows"
+  },
+  "TT2": {
+   "verdict": "partly",
+   "note": "counts problems in articles that merely contain an expert or firm actor, and has no official side"
+  },
+  "TT3": {
+   "verdict": "partly",
+   "note": "actor types that co-occur with the claim, not who voices it"
+  },
+  "TT4": {
+   "verdict": "wrong",
+   "note": "keeps announced and achieved but drops status from the output, so made and delivered cannot be told apart; free-text groups"
+  },
+  "EC1": {
+   "verdict": "partly",
+   "note": "free-text cause-effect pairs, each n<=2"
+  },
+  "EC2": {
+   "verdict": "partly",
+   "note": "proxy only: harmed plot targets in articles with a price-related measure; the schema has no cost-bearer field"
+  },
+  "EC3": {
+   "verdict": "partly",
+   "note": "keyword match on character names (coal, worker, miner); ignores the problems and public fields the question extracted"
+  },
+  "EC4": {
+   "verdict": "not answerable",
+   "note": "needs external statistics; the query lists measures and their status"
+  },
+  "IN1": {
+   "verdict": "partly",
+   "note": "joins every benefit or harm in the plot to every measure (cross product); firms helped or hurt are not linked to measures"
+  },
+  "IN2": {
+   "verdict": "sound",
+   "note": "status of policy_or_rule measures"
+  },
+  "IN3": {
+   "verdict": "sound",
+   "note": "foreign demand vs trade barrier counts"
+  },
+  "IN4": {
+   "verdict": "partly",
+   "note": "hero firms in state media by name; name variants (State Grid, State Grid Corporation of China) are not merged"
+  },
+  "GV1": {
+   "verdict": "partly",
+   "note": "local and firm measures per year; whether a specific central policy is echoed needs cross-article matching"
+  },
+  "GV2": {
+   "verdict": "partly",
+   "note": "problems raised by local_government actors without a mainland filter, so Singapore and Hong Kong bodies are counted; local grid subsidiaries (state_firm) are left out"
+  },
+  "GV3": {
+   "verdict": "partly",
+   "note": "problems raised abroad grouped by person name"
+  },
+  "GV4": {
+   "verdict": "sound",
+   "note": "counts public acceptance and burden"
+  },
+  "SN1": {
+   "verdict": "sound",
+   "note": "formulation counts; national rejuvenation is not in the schema"
+  },
+  "SN2": {
+   "verdict": "partly",
+   "note": "who raises problems, by name and actor type; hedged or coded language is not extracted"
+  },
+  "SN3": {
+   "verdict": "wrong",
+   "note": "cross product of formulation and problem per outlet group, so combinations are counted, not dimensions"
+  },
+  "SN4": {
+   "verdict": "wrong",
+   "note": "leaves out central_leadership (the State Council) and counts appearance, not credit"
+  },
+  "SN5": {
+   "verdict": "sound",
+   "note": "formulations by year"
+  }
+ }
+}

@@ -1,0 +1,339 @@
+{
+ "type": "object",
+ "properties": {
+  "actors": {
+   "type": "array",
+   "maxItems": 16,
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "enum": [
+       "IDS"
+      ]
+     },
+     "actor_type": {
+      "enum": [
+       "party",
+       "central_leadership",
+       "ministry_or_agency",
+       "local_government",
+       "state_firm",
+       "private_firm",
+       "expert_or_ngo",
+       "media",
+       "foreign_or_international",
+       "citizens",
+       "abstract_or_other"
+      ]
+     },
+     "mainland_china": {
+      "enum": [
+       "yes",
+       "no",
+       "not_applicable"
+      ]
+     }
+    },
+    "required": [
+     "id",
+     "actor_type",
+     "mainland_china"
+    ]
+   }
+  },
+  "sectors": {
+   "type": "array",
+   "maxItems": 3,
+   "items": {
+    "enum": [
+     "coal",
+     "oil_and_gas",
+     "renewables",
+     "nuclear",
+     "grid_and_storage",
+     "ev_and_batteries",
+     "power_and_carbon_market",
+     "general_or_other"
+    ]
+   }
+  },
+  "authorities_cited": {
+   "type": "array",
+   "maxItems": 2,
+   "items": {
+    "enum": [
+     "xi_quoted",
+     "party_document"
+    ]
+   }
+  },
+  "formulations": {
+   "type": "array",
+   "maxItems": 5,
+   "items": {
+    "type": "object",
+    "properties": {
+     "formulation": {
+      "enum": [
+       "ecological_civilization",
+       "shared_future",
+       "high_quality_development",
+       "dual_carbon_goals",
+       "energy_security_slogan",
+       "coal_as_backstop",
+       "china_global_leadership"
+      ]
+     },
+     "by": {
+      "enum": [
+       "IDS",
+       "outlet"
+      ]
+     },
+     "sentences": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4
+     }
+    },
+    "required": [
+     "formulation",
+     "by",
+     "sentences"
+    ]
+   }
+  },
+  "priority": {
+   "type": "object",
+   "properties": {
+    "position": {
+     "enum": [
+      "security_first",
+      "climate_first",
+      "both_compatible",
+      "not_raised"
+     ]
+    },
+    "sentences": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     },
+     "maxItems": 4
+    }
+   },
+   "required": [
+    "position",
+    "sentences"
+   ]
+  },
+  "problems": {
+   "type": "array",
+   "maxItems": 4,
+   "items": {
+    "type": "object",
+    "properties": {
+     "problem": {
+      "enum": [
+       "grid_or_market_barrier",
+       "coal_or_emissions",
+       "power_shortage",
+       "cost_or_financing",
+       "overcapacity",
+       "local_implementation",
+       "social_or_environmental_harm",
+       "other"
+      ]
+     },
+     "raised_by": {
+      "enum": [
+       "IDS",
+       "outlet"
+      ]
+     },
+     "solution": {
+      "type": "string"
+     },
+     "sentences": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4
+     }
+    },
+    "required": [
+     "problem",
+     "raised_by",
+     "solution",
+     "sentences"
+    ]
+   }
+  },
+  "measures": {
+   "type": "array",
+   "maxItems": 5,
+   "items": {
+    "type": "object",
+    "properties": {
+     "measure": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "target",
+       "policy_or_rule",
+       "market_or_subsidy"
+      ]
+     },
+     "issuer_level": {
+      "enum": [
+       "central",
+       "local",
+       "firm",
+       "foreign_or_other"
+      ]
+     },
+     "status": {
+      "enum": [
+       "proposed",
+       "announced",
+       "implementing",
+       "achieved",
+       "missed_or_delayed"
+      ]
+     },
+     "sentences": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4
+     }
+    },
+    "required": [
+     "measure",
+     "kind",
+     "issuer_level",
+     "status",
+     "sentences"
+    ]
+   }
+  },
+  "causal_claims": {
+   "type": "array",
+   "maxItems": 3,
+   "items": {
+    "type": "object",
+    "properties": {
+     "cause": {
+      "type": "string"
+     },
+     "effect": {
+      "type": "string"
+     },
+     "effect_area": {
+      "enum": [
+       "growth_and_jobs",
+       "industry_and_competitiveness",
+       "prices_and_costs",
+       "energy_security",
+       "emissions_and_environment",
+       "international_standing"
+      ]
+     },
+     "by": {
+      "enum": [
+       "IDS",
+       "outlet"
+      ]
+     },
+     "sentences": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4
+     }
+    },
+    "required": [
+     "cause",
+     "effect",
+     "effect_area",
+     "by",
+     "sentences"
+    ]
+   }
+  },
+  "trade": {
+   "type": "array",
+   "maxItems": 4,
+   "items": {
+    "type": "object",
+    "properties": {
+     "kind": {
+      "enum": [
+       "foreign_demand",
+       "trade_barrier",
+       "cooperation"
+      ]
+     },
+     "partner": {
+      "type": "string"
+     },
+     "sentences": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4
+     }
+    },
+    "required": [
+     "kind",
+     "partner",
+     "sentences"
+    ]
+   }
+  },
+  "public": {
+   "type": "object",
+   "properties": {
+    "mention": {
+     "enum": [
+      "acceptance",
+      "burden",
+      "both",
+      "none"
+     ]
+    },
+    "sentences": {
+     "type": "array",
+     "items": {
+      "type": "integer"
+     },
+     "maxItems": 4
+    }
+   },
+   "required": [
+    "mention",
+    "sentences"
+   ]
+  }
+ },
+ "required": [
+  "actors",
+  "sectors",
+  "authorities_cited",
+  "formulations",
+  "priority",
+  "problems",
+  "measures",
+  "causal_claims",
+  "trade",
+  "public"
+ ]
+}

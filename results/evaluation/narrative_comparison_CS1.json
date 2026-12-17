@@ -1,0 +1,170 @@
+{
+ "narratives": 567,
+ "language": "both",
+ "node_label_properties": [
+  "by",
+  "effect",
+  "formulation",
+  "home",
+  "kind",
+  "language",
+  "level",
+  "moralType",
+  "outletGroup",
+  "plotType",
+  "portrayal",
+  "position",
+  "problem",
+  "raisedBy",
+  "role",
+  "stance",
+  "status",
+  "textType",
+  "time"
+ ],
+ "outlet_group_vs_rest": {
+  "Mainland-PRC-commercial": {
+   "n": 96,
+   "mmd2": 0.0207,
+   "p": 0.007
+  },
+  "Mainland-PRC-state": {
+   "n": 347,
+   "mmd2": 0.0262,
+   "p": 0.001
+  },
+  "Non-Sinosphere": {
+   "n": 21,
+   "mmd2": 0.1113,
+   "p": 0.001
+  },
+  "Sinosphere-non-PRC": {
+   "n": 103,
+   "mmd2": 0.0402,
+   "p": 0.001
+  }
+ },
+ "k": 2,
+ "silhouette_by_k": {
+  "2": 0.0698,
+  "3": 0.0554,
+  "4": 0.0569,
+  "5": 0.0532,
+  "6": 0.0506,
+  "7": 0.0451,
+  "8": 0.046
+ },
+ "stability_ami": 1.0,
+ "clusters_vs_outlet_group": {
+  "ami": 0.033,
+  "p": 0.001
+ },
+ "clusters": [
+  {
+   "cluster": "c1",
+   "n": 358,
+   "outlet_groups": {
+    "Mainland-PRC-state": 233,
+    "Mainland-PRC-commercial": 73,
+    "Sinosphere-non-PRC": 46,
+    "Non-Sinosphere": 6
+   },
+   "languages": {
+    "CN": 205,
+    "EN": 153
+   },
+   "typical_labels": [
+    {
+     "label": "Plot.plotType=Story of Success",
+     "share": 0.85,
+     "share_overall": 0.8
+    },
+    {
+     "label": "Narrative.textType=official_statement_or_notice",
+     "share": 0.14,
+     "share_overall": 0.1
+    },
+    {
+     "label": "Formulation",
+     "share": 0.67,
+     "share_overall": 0.63
+    },
+    {
+     "label": "Formulation.formulation=high_quality_development",
+     "share": 0.27,
+     "share_overall": 0.23
+    },
+    {
+     "label": "Setting.time=past",
+     "share": 0.1,
+     "share_overall": 0.08
+    },
+    {
+     "label": "Character.kind=group_of_people",
+     "share": 0.37,
+     "share_overall": 0.35
+    }
+   ],
+   "examples": [
+    "ET-CN-02",
+    "ET-CN-03",
+    "ET-CN-04",
+    "ET-CN-07",
+    "ET-CN-10"
+   ]
+  },
+  {
+   "cluster": "c0",
+   "n": 209,
+   "outlet_groups": {
+    "Mainland-PRC-state": 114,
+    "Sinosphere-non-PRC": 57,
+    "Mainland-PRC-commercial": 23,
+    "Non-Sinosphere": 15
+   },
+   "languages": {
+    "EN": 130,
+    "CN": 79
+   },
+   "typical_labels": [
+    {
+     "label": "Speaker.kind=person",
+     "share": 1.0,
+     "share_overall": 0.67
+    },
+    {
+     "label": "Speaker.stance=affirming",
+     "share": 1.0,
+     "share_overall": 0.68
+    },
+    {
+     "label": "Speaker",
+     "share": 1.0,
+     "share_overall": 0.68
+    },
+    {
+     "label": "Character.home=foreign",
+     "share": 0.53,
+     "share_overall": 0.35
+    },
+    {
+     "label": "Narrative.textType=news_report",
+     "share": 0.86,
+     "share_overall": 0.72
+    },
+    {
+     "label": "Character.kind=organization",
+     "share": 0.79,
+     "share_overall": 0.68
+    }
+   ],
+   "examples": [
+    "ET-CN-01",
+    "ET-CN-08",
+    "ET-CN-09",
+    "ET-CN-103",
+    "ET-CN-106"
+   ]
+  }
+ ]
+}

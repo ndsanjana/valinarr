@@ -1,0 +1,163 @@
+{
+ "narratives": 284,
+ "language": "CN",
+ "node_label_properties": [
+  "by",
+  "effect",
+  "formulation",
+  "home",
+  "kind",
+  "language",
+  "level",
+  "moralType",
+  "outletGroup",
+  "plotType",
+  "portrayal",
+  "position",
+  "problem",
+  "raisedBy",
+  "role",
+  "stance",
+  "status",
+  "textType",
+  "time"
+ ],
+ "outlet_group_vs_rest": {
+  "Mainland-PRC-commercial": {
+   "n": 88,
+   "mmd2": 0.0126,
+   "p": 0.028
+  },
+  "Mainland-PRC-state": {
+   "n": 159,
+   "mmd2": 0.0213,
+   "p": 0.001
+  },
+  "Sinosphere-non-PRC": {
+   "n": 35,
+   "mmd2": 0.0512,
+   "p": 0.001
+  }
+ },
+ "k": 2,
+ "silhouette_by_k": {
+  "2": 0.0778,
+  "3": 0.068,
+  "4": 0.0642,
+  "5": 0.0583,
+  "6": 0.0583,
+  "7": 0.0559,
+  "8": 0.0489
+ },
+ "stability_ami": 1.0,
+ "clusters_vs_outlet_group": {
+  "ami": -0.006,
+  "p": 0.96
+ },
+ "clusters": [
+  {
+   "cluster": "c0",
+   "n": 213,
+   "outlet_groups": {
+    "Mainland-PRC-state": 118,
+    "Mainland-PRC-commercial": 67,
+    "Sinosphere-non-PRC": 27,
+    "Non-Sinosphere": 1
+   },
+   "languages": {
+    "CN": 213
+   },
+   "typical_labels": [
+    {
+     "label": "Narrative.textType=official_statement_or_notice",
+     "share": 0.18,
+     "share_overall": 0.14
+    },
+    {
+     "label": "Character.portrayal=neutral",
+     "share": 0.75,
+     "share_overall": 0.71
+    },
+    {
+     "label": "Setting.time=present",
+     "share": 0.4,
+     "share_overall": 0.37
+    },
+    {
+     "label": "Character.kind=group_of_people",
+     "share": 0.38,
+     "share_overall": 0.37
+    },
+    {
+     "label": "Character.role=None",
+     "share": 0.41,
+     "share_overall": 0.4
+    },
+    {
+     "label": "Priority.position=not_raised",
+     "share": 0.75,
+     "share_overall": 0.73
+    }
+   ],
+   "examples": [
+    "ET-CN-02",
+    "ET-CN-03",
+    "ET-CN-04",
+    "ET-CN-07",
+    "ET-CN-10"
+   ]
+  },
+  {
+   "cluster": "c1",
+   "n": 71,
+   "outlet_groups": {
+    "Mainland-PRC-state": 41,
+    "Mainland-PRC-commercial": 21,
+    "Sinosphere-non-PRC": 8,
+    "Non-Sinosphere": 1
+   },
+   "languages": {
+    "CN": 71
+   },
+   "typical_labels": [
+    {
+     "label": "Speaker.kind=person",
+     "share": 1.0,
+     "share_overall": 0.58
+    },
+    {
+     "label": "Speaker.stance=affirming",
+     "share": 1.0,
+     "share_overall": 0.6
+    },
+    {
+     "label": "Speaker",
+     "share": 1.0,
+     "share_overall": 0.6
+    },
+    {
+     "label": "Narrative.textType=news_report",
+     "share": 0.89,
+     "share_overall": 0.68
+    },
+    {
+     "label": "Character.home=foreign",
+     "share": 0.42,
+     "share_overall": 0.25
+    },
+    {
+     "label": "Setting.time=mixed",
+     "share": 0.56,
+     "share_overall": 0.44
+    }
+   ],
+   "examples": [
+    "ET-CN-01",
+    "ET-CN-08",
+    "ET-CN-09",
+    "ET-CN-103",
+    "ET-CN-106"
+   ]
+  }
+ ]
+}

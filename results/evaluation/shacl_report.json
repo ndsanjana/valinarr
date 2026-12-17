@@ -1,0 +1,28 @@
+{
+ "raw": {
+  "articles": 600,
+  "findings": 693,
+  "by_rule": {
+   "R5": {
+    "findings": 499,
+    "articles": 336
+   },
+   "R9": {
+    "findings": 194,
+    "articles": 131
+   }
+  },
+  "articles_with_any_violation": 131
+ },
+ "model": {
+  "articles": 600,
+  "findings": 499,
+  "by_rule": {
+   "R5": {
+    "findings": 499,
+    "articles": 336
+   }
+  },
+  "articles_with_any_violation": 0
+ }
+}

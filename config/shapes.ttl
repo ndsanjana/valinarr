@@ -1,0 +1,98 @@
+# SHACL shapes for the NPF knowledge graph: nine simple rules.
+# R1-R5 are the five rules specified by the domain expert, aligned with the codebook vocabulary.
+# R6-R9 are general checks: names and events are filled in, closed values are respected, references resolve,
+# and a plot step does not act on itself.
+
+@prefix sh:    <http://www.w3.org/ns/shacl#> .
+@prefix xsd:   <http://www.w3.org/2001/XMLSchema#> .
+@prefix owl:   <http://www.w3.org/2002/07/owl#> .
+@prefix npf:   <https://example.org/npf#> .
+@prefix npfsh: <https://example.org/npf-shapes#> .
+
+npfsh: a owl:Ontology ;
+    sh:declare [ sh:prefix "npf" ; sh:namespace "https://example.org/npf#"^^xsd:anyURI ] .
+
+# R1: a narrative has at most one plot (codebook 2.1, Rule P5).
+npfsh:R1 a sh:NodeShape ;
+    sh:targetClass npf:Narrative ;
+    sh:property [ sh:path npf:hasPlot ; sh:maxCount 1 ; sh:severity sh:Violation ;
+        sh:message "R1: a narrative has at most one plot." ] .
+
+# R2: every character has exactly one role from the codebook list (codebook 4.3), plus None
+# ("present, but not cast in a role", as in the coding table and the extraction prompt).
+npfsh:R2 a sh:NodeShape ;
+    sh:targetClass npf:Character ;
+    sh:property [ sh:path npf:role ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( "Hero" "Villain" "Victim" "Beneficiary" "Unclear" "None" ) ; sh:severity sh:Violation ;
+        sh:message "R2: a character has exactly one role: Hero, Villain, Victim, Beneficiary, Unclear or None." ] .
+
+# R3: every character has exactly one level (codebook 4.2).
+npfsh:R3 a sh:NodeShape ;
+    sh:targetClass npf:Character ;
+    sh:property [ sh:path npf:level ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( "State-level" "Domain-level" "Citizen-level" "Abstract force" ) ; sh:severity sh:Violation ;
+        sh:message "R3: a character has exactly one level: State-level, Domain-level, Citizen-level or Abstract force." ] .
+
+# R4: the plot type is one of the codebook's Jones and McBeth types, or none (codebook 5.2).
+npfsh:R4 a sh:NodeShape ;
+    sh:targetClass npf:Plot ;
+    sh:property [ sh:path npf:plotType ; sh:minCount 1 ; sh:maxCount 1 ;
+        sh:in ( "Story of Success" "Story of Decline" "Stymied Progress" "Change-Is-Only-an-Illusion"
+                "Story of Helplessness and Hope" "Conspiracy" "Blame the Victim" "Story of Uncertainty" "none" ) ;
+        sh:severity sh:Violation ;
+        sh:message "R4: the plot type is one of the eight codebook plot types, or none." ] .
+
+# R5: every character acts or is acted upon in some plot step (codebook Rule C1). A warning, because
+# the main chain is short and minor characters can fall outside it.
+npfsh:R5 a sh:NodeShape ;
+    sh:targetClass npf:Character ;
+    sh:severity sh:Warning ;
+    sh:sparql [ a sh:SPARQLConstraint ; sh:prefixes npfsh: ;
+        sh:message "R5: the character is neither the actor nor a target of any plot step." ;
+        sh:select """
+            SELECT $this WHERE {
+                ?narr npf:hasCharacter $this ; npf:codedBy "model" .
+                FILTER NOT EXISTS { ?narr npf:hasPlot/npf:hasStep/(npf:actor|(npf:hasImpact/npf:target)) $this }
+            }""" ] .
+
+# R6: characters and speakers have a name, plot steps have an event.
+npfsh:R6_name a sh:NodeShape ;
+    sh:targetClass npf:Character , npf:Speaker ;
+    sh:property [ sh:path npf:name ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+        sh:pattern "\\S" ; sh:severity sh:Violation ; sh:message "R6: a character or speaker has a name." ] .
+npfsh:R6_event a sh:NodeShape ;
+    sh:targetClass npf:PlotStep ;
+    sh:property [ sh:path npf:event ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+        sh:pattern "\\S" ; sh:severity sh:Violation ; sh:message "R6: a plot step has an event." ] .
+
+# R7: moral type and speaker stance come from the codebook lists (codebook 6.2, 4.4; None for no moral).
+npfsh:R7_moral a sh:NodeShape ;
+    sh:targetClass npf:Narrative ;
+    sh:property [ sh:path npf:moralType ; sh:maxCount 1 ; sh:in ( "Policy" "Ideological" "Dual" "None" ) ;
+        sh:severity sh:Violation ; sh:message "R7: the moral type is Policy, Ideological, Dual or None." ] .
+npfsh:R7_stance a sh:NodeShape ;
+    sh:targetClass npf:Speaker ;
+    sh:property [ sh:path npf:stance ; sh:maxCount 1 ; sh:in ( "affirming" "rejecting" "ambivalent" "neutral" ) ;
+        sh:severity sh:Violation ; sh:message "R7: the speaker stance is affirming, rejecting, ambivalent or neutral." ] .
+
+# R8: references point to characters that exist: a step's actor, a step's target, a speaker's character.
+npfsh:R8_actor a sh:NodeShape ;
+    sh:targetClass npf:PlotStep ;
+    sh:property [ sh:path npf:actor ; sh:class npf:Character ; sh:severity sh:Violation ;
+        sh:message "R8: the step's actor is not a character of the story." ] .
+npfsh:R8_target a sh:NodeShape ;
+    sh:targetClass npf:Impact ;
+    sh:property [ sh:path npf:target ; sh:minCount 1 ; sh:class npf:Character ; sh:severity sh:Violation ;
+        sh:message "R8: the step's target is not a character of the story." ] .
+# R9: a plot step's actor is not also one of its targets (the actor acts on others).
+npfsh:R9 a sh:NodeShape ;
+    sh:targetClass npf:PlotStep ;
+    sh:severity sh:Violation ;
+    sh:sparql [ a sh:SPARQLConstraint ; sh:prefixes npfsh: ;
+        sh:message "R9: the step's actor is also listed as its own target." ;
+        sh:select """SELECT $this ?value WHERE { $this npf:actor ?value ; npf:hasImpact/npf:target ?value . }""" ] .
+
+npfsh:R8_speaker a sh:NodeShape ;
+    sh:targetClass npf:Speaker ;
+    sh:property [ sh:path npf:character ; sh:maxCount 1 ; sh:class npf:Character ; sh:severity sh:Violation ;
+        sh:message "R8: the speaker's linked character is not a character of the story." ] .

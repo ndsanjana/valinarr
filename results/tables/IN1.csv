@@ -1,0 +1,51 @@
+year,sector,measure,kind,status,n
+2024,renewables,dual carbon goals,target,implementing,6
+2021,renewables,carbon peak and carbon neutrality,target,implementing,5
+2022,renewables,dual carbon goals,target,implementing,5
+2021,renewables,carbon peak by 2030 and carbon neutrality by 2060,target,announced,4
+2025,renewables,dual carbon goals,target,implementing,4
+2023,renewables,dual carbon goals,target,implementing,4
+2024,renewables,peak carbon dioxide emissions by 2030,target,announced,4
+2024,renewables,achieve carbon neutrality by 2060,target,announced,4
+2021,grid_and_storage,carbon peak and carbon neutrality,target,implementing,3
+2024,renewables,Opinions on Accelerating the Comprehensive Green Transformation of Economic and Social Development,policy_or_rule,implementing,3
+2025,grid_and_storage,dual carbon goals,target,implementing,3
+2024,general_or_other,dual carbon goals,target,implementing,3
+2024,grid_and_storage,dual carbon goals,target,implementing,3
+2022,grid_and_storage,dual carbon goals,target,implementing,3
+2023,coal,net-zero emissions by 2060,target,announced,3
+2023,renewables,net-zero emissions by 2060,target,announced,3
+2021,renewables,achieve carbon neutrality by 2060,target,announced,3
+2024,renewables,new energy security strategy,policy_or_rule,implementing,3
+2021,renewables,carbon neutrality by 2060,target,announced,3
+2021,grid_and_storage,carbon peak by 2030 and carbon neutrality by 2060,target,announced,2
+2021,grid_and_storage,carbon peaking and carbon neutrality,target,implementing,2
+2021,renewables,carbon peaking and carbon neutrality,target,implementing,2
+2024,coal,dual carbon goals,target,implementing,2
+2024,ev_and_batteries,dual carbon goals,target,implementing,2
+2024,grid_and_storage,Implementation Plan for Large-scale Equipment Renewal in Key Energy Fields,policy_or_rule,implementing,2
+2024,renewables,Implementation Plan for Large-scale Equipment Renewal in Key Energy Fields,policy_or_rule,implementing,2
+2024,grid_and_storage,Opinions on Accelerating the Comprehensive Green Transformation of Economic and Social Development,policy_or_rule,implementing,2
+2026,grid_and_storage,renewable energy hydrogen production scale to reach 2 million tons by 2030,target,announced,2
+2026,renewables,renewable energy hydrogen production scale to reach 2 million tons by 2030,target,announced,2
+2026,renewables,dual carbon strategy,target,implementing,2
+2021,power_and_carbon_market,carbon peak and carbon neutrality,target,implementing,2
+2025,power_and_carbon_market,dual carbon goals,target,implementing,2
+2024,power_and_carbon_market,dual carbon goals,target,implementing,2
+2025,power_and_carbon_market,market-based reform of new energy feed-in tariffs,market_or_subsidy,announced,2
+2025,renewables,market-based reform of new energy feed-in tariffs,market_or_subsidy,announced,2
+2024,renewables,carbon peak and carbon neutrality goals,target,implementing,2
+2026,grid_and_storage,dual carbon goals,target,implementing,2
+2021,renewables,carbon neutrality by 2060,target,implementing,2
+2026,coal,15th Five-Year Plan for Coal Industry Development,policy_or_rule,announced,2
+2023,coal,dual carbon goals,target,implementing,2
+2023,coal,carbon neutrality by 2060,target,announced,2
+2023,renewables,carbon neutrality by 2060,target,announced,2
+2022,grid_and_storage,construction of large-scale wind and photovoltaic power bases,policy_or_rule,implementing,2
+2022,renewables,construction of large-scale wind and photovoltaic power bases,policy_or_rule,implementing,2
+2022,oil_and_gas,net-zero targets,target,missed_or_delayed,2
+2022,renewables,net-zero targets,target,missed_or_delayed,2
+2022,oil_and_gas,expansion of fossil fuel infrastructure,market_or_subsidy,implementing,2
+2022,renewables,expansion of fossil fuel infrastructure,market_or_subsidy,implementing,2
+2022,oil_and_gas,lifting ban on fracking,policy_or_rule,implementing,2
+2022,renewables,lifting ban on fracking,policy_or_rule,implementing,2

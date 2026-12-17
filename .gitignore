@@ -1,0 +1,13 @@
+# articles, annotations and article-level output are not shared
+data/*
+!data/README.md
+out/
+cache/
+annotations*.json
+NPF_backup*.json
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+desktop.ini

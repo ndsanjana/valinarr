@@ -1,0 +1,56 @@
+{
+ "core_triples": 69363,
+ "core_in_every_question_graph": true,
+ "core_share": {
+  "min": 0.675,
+  "median": 0.788,
+  "max": 0.968,
+  "by_question": {
+   "CS1": 0.829,
+   "CS2": 0.788,
+   "CS3": 0.688,
+   "CS4": 0.85,
+   "TT1": 0.717,
+   "TT2": 0.693,
+   "TT3": 0.745,
+   "TT4": 0.805,
+   "EC1": 0.691,
+   "EC2": 0.684,
+   "EC3": 0.859,
+   "EC4": 0.734,
+   "IN1": 0.675,
+   "IN2": 0.819,
+   "IN3": 0.968,
+   "IN4": 0.788,
+   "GV1": 0.684,
+   "GV2": 0.733,
+   "GV3": 0.688,
+   "GV4": 0.957,
+   "SN1": 0.938,
+   "SN2": 0.72,
+   "SN3": 0.823,
+   "SN4": 0.788,
+   "SN5": 0.909
+  }
+ },
+ "elements": 4816,
+ "elements_citing_a_sentence": 4816,
+ "articles_with_policy_implementing": {
+  "TT4": 257,
+  "EC2": 206,
+  "EC4": 219,
+  "IN1": 276,
+  "IN2": 322,
+  "GV1": 282
+ },
+ "portrayal_and_effects": {
+  "CS3": {
+   "china_as_victim": 0,
+   "leadership_harmed": 4
+  }
+ },
+ "query_lines": {
+  "min": 9,
+  "max": 18
+ }
+}

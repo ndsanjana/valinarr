@@ -1,0 +1,171 @@
+{
+ "narratives": 567,
+ "language": "both",
+ "node_label_properties": [
+  "actorType",
+  "by",
+  "effect",
+  "formulation",
+  "home",
+  "kind",
+  "language",
+  "level",
+  "mainlandChina",
+  "moralType",
+  "outletGroup",
+  "plotType",
+  "portrayal",
+  "problem",
+  "raisedBy",
+  "role",
+  "stance",
+  "status",
+  "textType",
+  "time"
+ ],
+ "outlet_group_vs_rest": {
+  "Mainland-PRC-commercial": {
+   "n": 96,
+   "mmd2": 0.0235,
+   "p": 0.005
+  },
+  "Mainland-PRC-state": {
+   "n": 347,
+   "mmd2": 0.0454,
+   "p": 0.001
+  },
+  "Non-Sinosphere": {
+   "n": 21,
+   "mmd2": 0.199,
+   "p": 0.001
+  },
+  "Sinosphere-non-PRC": {
+   "n": 103,
+   "mmd2": 0.0838,
+   "p": 0.001
+  }
+ },
+ "k": 2,
+ "silhouette_by_k": {
+  "2": 0.1107,
+  "3": 0.0732,
+  "4": 0.0681,
+  "5": 0.0625,
+  "6": 0.057,
+  "7": 0.0535,
+  "8": 0.0526
+ },
+ "stability_ami": 1.0,
+ "clusters_vs_outlet_group": {
+  "ami": 0.111,
+  "p": 0.001
+ },
+ "clusters": [
+  {
+   "cluster": "c0",
+   "n": 360,
+   "outlet_groups": {
+    "Mainland-PRC-state": 252,
+    "Mainland-PRC-commercial": 77,
+    "Sinosphere-non-PRC": 30,
+    "Non-Sinosphere": 1
+   },
+   "languages": {
+    "CN": 199,
+    "EN": 161
+   },
+   "typical_labels": [
+    {
+     "label": "Actor.actorType=state_firm",
+     "share": 0.48,
+     "share_overall": 0.35
+    },
+    {
+     "label": "Formulation",
+     "share": 0.74,
+     "share_overall": 0.62
+    },
+    {
+     "label": "Actor.mainlandChina=yes",
+     "share": 1.0,
+     "share_overall": 0.89
+    },
+    {
+     "label": "Formulation.formulation=dual_carbon_goals",
+     "share": 0.52,
+     "share_overall": 0.41
+    },
+    {
+     "label": "Plot.plotType=Story of Success",
+     "share": 0.91,
+     "share_overall": 0.8
+    },
+    {
+     "label": "Formulation.by=outlet",
+     "share": 0.43,
+     "share_overall": 0.32
+    }
+   ],
+   "examples": [
+    "ET-CN-01",
+    "ET-CN-03",
+    "ET-CN-04",
+    "ET-CN-09",
+    "ET-CN-10"
+   ]
+  },
+  {
+   "cluster": "c1",
+   "n": 207,
+   "outlet_groups": {
+    "Mainland-PRC-state": 95,
+    "Sinosphere-non-PRC": 73,
+    "Non-Sinosphere": 20,
+    "Mainland-PRC-commercial": 19
+   },
+   "languages": {
+    "EN": 122,
+    "CN": 85
+   },
+   "typical_labels": [
+    {
+     "label": "Actor.mainlandChina=no",
+     "share": 1.0,
+     "share_overall": 0.5
+    },
+    {
+     "label": "Actor.actorType=foreign_or_international",
+     "share": 0.8,
+     "share_overall": 0.37
+    },
+    {
+     "label": "Character.home=foreign",
+     "share": 0.69,
+     "share_overall": 0.35
+    },
+    {
+     "label": "Character.home=transnational",
+     "share": 0.56,
+     "share_overall": 0.3
+    },
+    {
+     "label": "Character.kind=international_body",
+     "share": 0.3,
+     "share_overall": 0.13
+    },
+    {
+     "label": "Character.portrayal=negative",
+     "share": 0.46,
+     "share_overall": 0.3
+    }
+   ],
+   "examples": [
+    "ET-CN-02",
+    "ET-CN-07",
+    "ET-CN-08",
+    "ET-CN-103",
+    "ET-CN-105"
+   ]
+  }
+ ]
+}

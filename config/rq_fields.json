@@ -1,0 +1,106 @@
+{
+ "CS1": [
+  "formulations",
+  "priority",
+  "problems"
+ ],
+ "CS2": [
+  "actors"
+ ],
+ "CS3": [
+  "actors",
+  "formulations",
+  "problems",
+  "trade"
+ ],
+ "CS4": [
+  "priority",
+  "problems"
+ ],
+ "TT1": [
+  "actors",
+  "problems"
+ ],
+ "TT2": [
+  "actors",
+  "sectors",
+  "priority",
+  "problems"
+ ],
+ "TT3": [
+  "actors",
+  "sectors",
+  "formulations"
+ ],
+ "TT4": [
+  "measures"
+ ],
+ "EC1": [
+  "actors",
+  "causal_claims"
+ ],
+ "EC2": [
+  "actors",
+  "sectors",
+  "measures"
+ ],
+ "EC3": [
+  "sectors",
+  "problems",
+  "public"
+ ],
+ "EC4": [
+  "measures",
+  "causal_claims"
+ ],
+ "IN1": [
+  "actors",
+  "sectors",
+  "measures"
+ ],
+ "IN2": [
+  "measures"
+ ],
+ "IN3": [
+  "trade"
+ ],
+ "IN4": [
+  "actors"
+ ],
+ "GV1": [
+  "actors",
+  "measures"
+ ],
+ "GV2": [
+  "actors",
+  "problems"
+ ],
+ "GV3": [
+  "actors",
+  "formulations",
+  "problems"
+ ],
+ "GV4": [
+  "public"
+ ],
+ "SN1": [
+  "authorities_cited",
+  "formulations"
+ ],
+ "SN2": [
+  "actors",
+  "problems"
+ ],
+ "SN3": [
+  "formulations",
+  "priority",
+  "problems"
+ ],
+ "SN4": [
+  "actors"
+ ],
+ "SN5": [
+  "formulations",
+  "priority"
+ ]
+}

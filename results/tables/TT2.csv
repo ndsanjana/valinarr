@@ -1,0 +1,17 @@
+actorType,problem,n
+expert_or_ngo,coal_or_emissions,126
+expert_or_ngo,cost_or_financing,91
+private_firm,coal_or_emissions,79
+private_firm,cost_or_financing,67
+expert_or_ngo,grid_or_market_barrier,65
+expert_or_ngo,other,51
+private_firm,grid_or_market_barrier,45
+expert_or_ngo,power_shortage,41
+private_firm,other,38
+private_firm,local_implementation,38
+expert_or_ngo,social_or_environmental_harm,36
+expert_or_ngo,local_implementation,33
+private_firm,social_or_environmental_harm,27
+private_firm,power_shortage,17
+private_firm,overcapacity,11
+expert_or_ngo,overcapacity,8

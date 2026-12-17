@@ -1,0 +1,302 @@
+{
+ "type": "object",
+ "properties": {
+  "screening": {
+   "type": "object",
+   "properties": {
+    "has_text": {
+     "type": "boolean"
+    },
+    "narrative_status": {
+     "enum": [
+      "full",
+      "partial",
+      "non_narrative"
+     ]
+    },
+    "text_type": {
+     "enum": [
+      "news_report",
+      "opinion_or_commentary",
+      "interview",
+      "official_statement_or_notice",
+      "analysis_or_expert_report",
+      "other"
+     ]
+    },
+    "reason": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "has_text",
+    "narrative_status",
+    "text_type",
+    "reason"
+   ]
+  },
+  "core_claim": {
+   "type": "string"
+  },
+  "setting": {
+   "type": "object",
+   "properties": {
+    "place": {
+     "type": "string"
+    },
+    "time": {
+     "enum": [
+      "past",
+      "present",
+      "future",
+      "mixed"
+     ]
+    },
+    "background": {
+     "type": "string"
+    }
+   },
+   "required": [
+    "place",
+    "time",
+    "background"
+   ]
+  },
+  "characters": {
+   "type": "array",
+   "maxItems": 5,
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "person",
+       "group_of_people",
+       "organization",
+       "government",
+       "international_body",
+       "nonhuman_force",
+       "thing_at_stake"
+      ]
+     },
+     "level": {
+      "enum": [
+       "State-level",
+       "Domain-level",
+       "Citizen-level",
+       "Abstract force"
+      ]
+     },
+     "home": {
+      "enum": [
+       "domestic",
+       "foreign",
+       "transnational",
+       "unspecified"
+      ]
+     },
+     "role": {
+      "enum": [
+       "Hero",
+       "Villain",
+       "Victim",
+       "Beneficiary",
+       "None"
+      ]
+     },
+     "reason": {
+      "type": "string"
+     },
+     "portrayal": {
+      "enum": [
+       "positive",
+       "negative",
+       "neutral"
+      ]
+     },
+     "is_narrator": {
+      "type": "boolean"
+     },
+     "sentences": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4
+     }
+    },
+    "required": [
+     "id",
+     "name",
+     "kind",
+     "level",
+     "home",
+     "role",
+     "reason",
+     "portrayal",
+     "is_narrator",
+     "sentences"
+    ]
+   }
+  },
+  "speakers": {
+   "type": "array",
+   "maxItems": 8,
+   "items": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string"
+     },
+     "name": {
+      "type": "string"
+     },
+     "character": {
+      "type": "string"
+     },
+     "kind": {
+      "enum": [
+       "person",
+       "group_of_people",
+       "organization",
+       "government",
+       "international_body",
+       "nonhuman_force",
+       "thing_at_stake"
+      ]
+     },
+     "stance": {
+      "enum": [
+       "affirming",
+       "rejecting",
+       "ambivalent",
+       "neutral"
+      ]
+     },
+     "sentences": {
+      "type": "array",
+      "items": {
+       "type": "integer"
+      },
+      "maxItems": 4
+     }
+    },
+    "required": [
+     "id",
+     "name",
+     "character",
+     "kind",
+     "stance",
+     "sentences"
+    ]
+   }
+  },
+  "plot": {
+   "type": "object",
+   "properties": {
+    "chain": {
+     "type": "array",
+     "maxItems": 5,
+     "items": {
+      "type": "object",
+      "properties": {
+       "event": {
+        "type": "string"
+       },
+       "actor": {
+        "type": "string"
+       },
+       "targets": {
+        "type": "array",
+        "maxItems": 4,
+        "items": {
+         "type": "object",
+         "properties": {
+          "id": {
+           "type": "string"
+          },
+          "effect": {
+           "enum": [
+            "benefits",
+            "harms",
+            "neutral"
+           ]
+          }
+         },
+         "required": [
+          "id",
+          "effect"
+         ]
+        }
+       },
+       "status": {
+        "enum": [
+         "happened",
+         "expected"
+        ]
+       },
+       "sentences": {
+        "type": "array",
+        "items": {
+         "type": "integer"
+        },
+        "maxItems": 4
+       }
+      },
+      "required": [
+       "event",
+       "actor",
+       "targets",
+       "status",
+       "sentences"
+      ]
+     }
+    },
+    "plot_type": {
+     "enum": [
+      "Story of Success",
+      "Story of Decline",
+      "Stymied Progress",
+      "Change-Is-Only-an-Illusion",
+      "Story of Helplessness and Hope",
+      "Conspiracy",
+      "Blame the Victim",
+      "Story of Uncertainty",
+      "none"
+     ]
+    }
+   },
+   "required": [
+    "chain",
+    "plot_type"
+   ]
+  },
+  "moral": {
+   "type": "string"
+  },
+  "moral_type": {
+   "enum": [
+    "Policy",
+    "Ideological",
+    "Dual",
+    "None"
+   ]
+  }
+ },
+ "required": [
+  "screening",
+  "core_claim",
+  "setting",
+  "characters",
+  "speakers",
+  "plot",
+  "moral",
+  "moral_type"
+ ]
+}

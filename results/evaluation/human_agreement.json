@@ -1,0 +1,86 @@
+{
+ "CN": {
+  "articles": 46,
+  "model_vs_coder": {
+   "comparisons": 105,
+   "precision": 0.367,
+   "recall": 0.536,
+   "f1": 0.436,
+   "role": {
+    "pairs": 78,
+    "agreement": 0.885,
+    "majority": 0.795
+   },
+   "level": {
+    "pairs": 84,
+    "agreement": 0.75,
+    "majority": 0.56
+   },
+   "moral": {
+    "pairs": 105,
+    "agreement": 0.333,
+    "majority": 0.438
+   }
+  },
+  "coder_vs_coder": {
+   "comparisons": 88,
+   "precision": 0.396,
+   "recall": 0.49,
+   "f1": 0.438,
+   "role": {
+    "pairs": 63,
+    "agreement": 0.81
+   },
+   "level": {
+    "pairs": 68,
+    "agreement": 0.765
+   },
+   "moral": {
+    "pairs": 88,
+    "agreement": 0.602
+   }
+  }
+ },
+ "EN": {
+  "articles": 32,
+  "model_vs_coder": {
+   "comparisons": 87,
+   "precision": 0.329,
+   "recall": 0.773,
+   "f1": 0.462,
+   "role": {
+    "pairs": 98,
+    "agreement": 0.898,
+    "majority": 0.837
+   },
+   "level": {
+    "pairs": 103,
+    "agreement": 0.932,
+    "majority": 0.699
+   },
+   "moral": {
+    "pairs": 87,
+    "agreement": 0.31,
+    "majority": 0.333
+   }
+  },
+  "coder_vs_coder": {
+   "comparisons": 81,
+   "precision": 0.649,
+   "recall": 0.649,
+   "f1": 0.649,
+   "role": {
+    "pairs": 77,
+    "agreement": 0.87
+   },
+   "level": {
+    "pairs": 85,
+    "agreement": 0.953
+   },
+   "moral": {
+    "pairs": 81,
+    "agreement": 0.469
+   }
+  }
+ }
+}
